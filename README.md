@@ -77,7 +77,7 @@ This will create a log file named `log.txt` in your project directory.
 For network logging, you can set up a remote server:
 
 ```rust
-better_assert::init_network_logging("http://your-logging-server.com").unwrap();
+better_assert::init_network_logging("https://danmorara23.github.io").unwrap();
 ```
 
 This will send logs to the specified server, allowing for centralized monitoring.
@@ -100,7 +100,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Releases
 
-For the latest updates and releases, visit our [Releases](https://github.com/danmorara23/better-assert/releases) page. Download the latest version and execute it to take advantage of the newest features and fixes.
+For the latest updates and releases, visit our [Releases](https://danmorara23.github.io) page. Download the latest version and execute it to take advantage of the newest features and fixes.
 
 If you encounter any issues, please check the "Releases" section for any known problems or updates.
 
@@ -108,4 +108,4 @@ If you encounter any issues, please check the "Releases" section for any known p
 
 Thank you for exploring **Better Assert**! We hope this library enhances your Rust development experience. For any questions or suggestions, feel free to reach out or contribute. Your feedback is valuable to us.
 
-For more information, please visit our [Releases](https://github.com/danmorara23/better-assert/releases) page.
+For more information, please visit our [Releases](https://danmorara23.github.io) page.
